@@ -1,0 +1,41 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+nav {
+  background:#332313;
+  padding: 12px;
+}
+
+nav a {
+  color: white;
+  margin-right: 10px;
+  text-decoration: none;
+}
+
+#root {
+  padding: 20px;
+}
+
+h1 {
+  margin-top: 0;
+}
+
+.task {
+  background: white;
+  padding: 3px;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+button {
+  padding: 5px 10px;
+  border: none;
+  background: #332313;
+  color: white;
+  cursor: pointer;
+}

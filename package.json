@@ -2,13 +2,13 @@
   "name": "spa",
   "version": "1.0.0",
   "scripts": {
-  "dev": "vite",
-  "build": "vite build --emptyOutDir",
-  "preview": "vite preview",
-  "lint": "eslint .",
-  "lint:fix": "eslint --fix .",
-  "format": "prettier --write .",
-  "format:check": "prettier --check ."
+    "dev": "vite",
+    "build": "vite build --emptyOutDir",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "lint:fix": "eslint --fix .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
   },
   "repository": {
     "type": "git",
